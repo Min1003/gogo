@@ -1,0 +1,28 @@
+{
+  "dicom": {
+    "root_path": "\\\\DENTRI_SERVER\\Dicom",
+    "ct_load_workers": 8,
+    "enable_local_cache": true
+  },
+  "willmaster": {
+    "exe_path": "C:\\Will-Master\\WillMaster.exe",
+    "main_exe_path": "C:\\Will-Master\\Will-Master.exe",
+    "camera_exe_path": "C:\\Will-Master\\WillCamera.exe",
+    "argument_ini_path": "C:\\Will-Master\\Argument.ini"
+  },
+  "dentweb": {
+    "enabled": true,
+    "poll_interval_ms": 1000,
+    "top_left_region": {
+      "max_x": 680,
+      "max_y": 220
+    },
+    "chart_no_automation_id": "",
+    "patient_name_automation_id": "",
+    "chart_no_regex": "\\b(\\d{4,10})\\b"
+  },
+  "camera": {
+    "save_to_dicom_server": true,
+    "default_resolution": [1280, 720]
+  }
+}

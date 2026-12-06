@@ -1,0 +1,11 @@
+PyQt5>=5.15.0
+pydicom>=3.0.0
+pylibjpeg>=2.0.0
+pylibjpeg-libjpeg>=2.1.0,<2.4.0
+imagecodecs>=2023.1.23
+numpy>=1.26.0,<2.0.0
+scipy>=1.13.0
+Pillow>=10.4.0
+opencv-python>=4.9.0,<4.12.0
+uiautomation>=2.0.18
+pymysql>=1.1.0
